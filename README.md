@@ -45,3 +45,9 @@ OUTPUT:
 RESULT:
 The implementation of rail fence transposition technique using c program is successful.
 ```
+
+## Sample output
+
+![Sample output](images/output.svg)
+
+*Illustrative sample run; the supplied PDF did not include an output screenshot.*
