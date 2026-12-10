@@ -61,5 +61,4 @@ int main()
 ![Rail Fence output](images/output.svg)
 
 ## Result
-## Result
 The implementation of the Rail Fence transposition technique using a C program is successful.
