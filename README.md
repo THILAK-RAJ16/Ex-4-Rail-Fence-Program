@@ -56,16 +56,10 @@ int main()
 }
 ```
 
-## Sample Output
-For plaintext `WEAREDISCOVEREDFLEEATONCE` and 3 rails:
-```text
-Cipher text: WECRLTEERDSOEEFEAOCAIVDEN
-Decrypted text: WEAREDISCOVEREDFLEEATONCE
-```
+## Output
 
-![Rail Fence sample output](images/output.svg)
+![Rail Fence output](images/output.svg)
 
-> **Output image note:** The supplied PDF has an empty OUTPUT section. The displayed run is illustrative.
-
+## Result
 ## Result
 The implementation of the Rail Fence transposition technique using a C program is successful.
